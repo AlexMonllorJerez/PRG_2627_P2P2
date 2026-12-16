@@ -2,6 +2,10 @@
 CXX = g++
 CXXFLAGS = -std=c++11 -Wall -Wextra
 
+bin/testBSTreeDict:testBSTree.cpp BSTreeDict.h Dict.h BSNode.h TableEntry.h
+	mkdir -p bin
+	$(CXX) $(CXXFLAGS) -o bin/testBSTreeDict testBSTreeDict.cpp
+
 bin/testBSTree:testBSTree.cpp BSTree.h BSNode.h
 	mkdir -p bin
 	$(CXX) $(CXXFLAGS) -o bin/testBSTree testBSTree.cpp
